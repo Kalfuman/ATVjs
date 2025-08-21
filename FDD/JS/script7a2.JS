@@ -1,0 +1,5 @@
+var n = 10
+while ( n >=1);
+document . write(n);
+n--;
+
